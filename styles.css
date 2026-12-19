@@ -273,3 +273,12 @@ h2.display { font-size: clamp(40px, 5.2vw, 72px); }
 @media (max-width: 767px) {
   .hero-img { animation: none; object-position: 50% 50%; }
 }
+
+/* ===== Christmas buttons (Dec 2026). Matches Emily's holiday board: deep cranberry fill, white serif caps, soft rounded corners. Delete this block after the holidays to go back to honey. ===== */
+:root { --xmas: #5e140a; --xmas-hover: #7a1c10; }
+.btn { border-color: var(--xmas); border-radius: 10px; font-family: var(--serif); font-size: 14px; font-weight: 700; letter-spacing: .08em; }
+.btn-solid { background: var(--xmas); border-color: var(--xmas); color: #ffffff; }
+.btn-solid:hover { background: var(--xmas-hover); border-color: var(--xmas-hover); }
+.btn-line { background: #ffffff; color: var(--xmas); }
+.btn-line:hover { background: var(--xmas); border-color: var(--xmas); color: #ffffff; }
+@media (max-width: 767px) { .action-bar { grid-template-columns: 1fr 0.8fr 1.2fr; } .action-bar .btn { padding: 0 4px; font-size: 12px; letter-spacing: .04em; white-space: nowrap; } }

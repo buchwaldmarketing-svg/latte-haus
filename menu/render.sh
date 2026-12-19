@@ -28,7 +28,8 @@ print(n, 'mobile', m.size)
 PY
 }
 
-render menu.html latte-haus-menu.pdf menu-v4
+render menu.html latte-haus-menu.pdf menu-v5
 # Image names are cached for a year: bump the -vN prefix (and script.js MENUS) whenever the fall menu changes.
-render fall.html latte-haus-fall-menu.pdf fall-menu-v4
-ls -la latte-haus-menu.pdf latte-haus-fall-menu.pdf images/menu-v4*.webp images/fall-menu-v4*.webp
+# Fall menu parked for the holidays: render fall.html latte-haus-fall-menu.pdf fall-menu-v4
+render holiday.html latte-haus-holiday-menu.pdf holiday-menu-v1
+ls -la latte-haus-menu.pdf latte-haus-holiday-menu.pdf images/menu-v5*.webp images/holiday-menu-v1*.webp
